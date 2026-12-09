@@ -1,0 +1,1 @@
+export default function Brand(){return <header className="topbar"><div className="brandmark"><div className="brand-square">N</div><div className="brand">NIGERIA INFO<small>PRESIDENTIAL SURROGATES DEBATE</small></div></div><div className="small" style={{color:'#c4d0dd'}}>LIVE AUDIENCE POLLS</div></header>}
